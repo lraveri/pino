@@ -64,6 +64,12 @@ last Pino major line that supported it. The [Schedule](#lts-schedule) below maps
 each Pino release line to the Node.js versions it supports; for example, to stay
 on Node.js 14, install the latest `8.x` release with `"pino": "8.x"`.
 
+The following runtime change is a proposal for the next major release only. It
+must not be merged into the current `10.x` line: `10.x` continues to support
+Node.js 20, while the proposed `11.x` minimum is Node.js 22 (`engines.node`
+`>=22`). The proposed CI matrix is Node.js 22, 24, and 26. Final support dates
+for `11.x` must be confirmed when that major is released.
+
 [node-release]: https://github.com/nodejs/release#release-schedule
 
 <a name="lts-schedule"></a>
@@ -72,6 +78,7 @@ on Node.js 14, install the latest `8.x` release with `"pino": "8.x"`.
 
 | Version | Release Date | End Of LTS Date | Node.js              |
 | :------ | :----------- | :-------------- | :------------------- |
+| 10.x    | 2025-10-03   | TBD             | 20, 22, 24            |
 | 9.x     | 2024-04-26   | TBD             | 18, 20, 22            |
 | 8.x     | 2022-06-01   | 2024-10-26      | 14, 16, 18, 20        |
 | 7.x     | 2021-10-14   | 2023-06-01      | 12, 14, 16           |

@@ -2,6 +2,9 @@
   "name": "pino",
   "version": "10.4.0",
   "description": "super fast, all natural json logger",
+  "engines": {
+    "node": ">=22"
+  },
   "main": "pino.js",
   "type": "commonjs",
   "types": "pino.d.ts",
